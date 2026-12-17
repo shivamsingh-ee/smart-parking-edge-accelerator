@@ -1,7 +1,11 @@
-# Smart Parking Edge Accelerator - Shivam Singh
+# Smart Parking Edge Accelerator
 
-Event-driven smart parking: vacant slot shown and reserved immediately,
-prediction only when the lot is full or for future booking.
+**Shivam Singh** - Digital IC Design Engineer, MS EE Arizona State University (2024)
+
+Event-driven smart parking: vacant slot shown and reserved immediately.
+Prediction only when the lot is full or for future booking.
+
+![Diagram](diagram.png)
 
 ## Features
 - Vacant slot detection and instant reservation
@@ -9,12 +13,24 @@ prediction only when the lot is full or for future booking.
 - On-chip edge decision, low energy per event
 - Sparse GCN availability prediction for full lot
 - Vehicle class: vacant / car / EV / bike / false trigger
-- Simulation study with synthetic traces, assumed parameters
 
-## Results (simulation)
-- Gated fusion accuracy 93.1%, second sensor on 30.9% events
-- GCN free-slot MAE 0.91 / 1.32 / 1.91 at +15/+30/+60 min
-- Event-driven energy 5.36 J/day vs polling 8.77 J/day
+## Results (simulation study)
+- Gated fusion accuracy: 93.1%
+- Second sensor on: 30.9% of events
+- GCN free-slot MAE: 0.91 / 1.32 / 1.91 at +15 / +30 / +60 min
+- Energy: 5.36 J/day event-driven vs 8.77 J/day polling
+
+Simulation only: synthetic traces, assumed parameters, no field data.
+
+## Files
+- `run_simulation.py` - main simulation
+- `fusion_classifier.py` - sensor fusion
+- `gcn_model.py` - availability prediction
+- `energy_model.py` - energy model
+- `diagram.png` - system diagram
 
 ## Run
-python3 code/src/run_simulation.py
+```bash
+pip install numpy pandas matplotlib
+python3 run_simulation.py
+```
