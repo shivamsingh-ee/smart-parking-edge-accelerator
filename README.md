@@ -5,7 +5,7 @@
 Event-driven smart parking: vacant slot shown and reserved immediately.
 Prediction only when the lot is full or for future booking.
 
-![Diagram](diagram.png)
+![Diagram](diagram-v2.png)
 
 ## Features
 - Vacant slot detection and instant reservation
