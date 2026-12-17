@@ -1,0 +1,11 @@
+name: run
+on: [push]
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: pip install numpy pandas matplotlib
+      - name: Run simulation
+        run: MPLBACKEND=Agg python3 run_simulation.py
