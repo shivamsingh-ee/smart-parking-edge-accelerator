@@ -1,3 +1,4 @@
+![Results](results-graph.png)
 # Smart Parking Edge Accelerator
 
 **Shivam Singh** - Digital IC Design Engineer, MS EE Arizona State University (2024)
